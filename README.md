@@ -52,8 +52,8 @@ Make sure you have the following installed:
 ### Step 1: Clone the Repository
 Clone the project from GitHub and navigate to the project directory:
 ```bash
-git clone <your-repository-github-url>
-cd Colson_Hotel
+git clone https://github.com/NguyenThiNgocAnh03/Colson_House.git
+cd Colson_House
 ```
 
 ---
